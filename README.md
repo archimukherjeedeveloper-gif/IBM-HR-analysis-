@@ -1,0 +1,1 @@
+"IBM HR Analytics README" typically refers to the documentation for a fictional dataset created by IBM data scientists and shared publicly for predicting employee attrition. This dataset includes details on demographics, job factors, compensation, and behavioral traits for 1,470 employees across 35 features, with a target variable indicating attrition
